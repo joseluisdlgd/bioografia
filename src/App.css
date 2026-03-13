@@ -1,31 +1,85 @@
-.App {
-  text-align: center;
+/* Fondo general */
+body{
+  background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color:white;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* Contenedor principal */
+.container{
+  background:white;
+  color:#333;
+  border-radius:12px;
+  padding:30px;
+  box-shadow:0px 10px 30px rgba(0,0,0,0.2);
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+/* Navbar */
+header{
+  margin-bottom:30px;
 }
 
-.App-link {
-  color: #61dafb;
+nav a{
+  font-weight:600;
+  transition:0.3s;
 }
 
-.heart {
-  color: #ff0000;
+nav a:hover{
+  color:#0d6efd;
 }
 
-.small {
-  font-size: 0.75rem;
+/* Secciones */
+section{
+  padding-top:50px;
+  padding-bottom:50px;
+}
+
+/* Título principal */
+h1{
+  font-weight:bold;
+  color:#0d6efd;
+}
+
+/* Títulos de secciones */
+h2{
+  margin-bottom:25px;
+  font-weight:700;
+  border-left:5px solid #0d6efd;
+  padding-left:10px;
+}
+
+/* Línea de tiempo */
+.list-group-item{
+  border-left:4px solid #0d6efd;
+  margin-bottom:10px;
+  border-radius:6px;
+}
+
+/* Logros */
+#logros li{
+  background:#f8f9fa;
+  padding:12px;
+  border-radius:6px;
+  margin-bottom:10px;
+}
+
+/* Galería */
+#galeria img{
+  border-radius:10px;
+  transition:0.3s;
+}
+
+#galeria img:hover{
+  transform:scale(1.07);
+  box-shadow:0px 8px 20px rgba(0,0,0,0.3);
+}
+
+/* Formulario */
+form{
+  max-width:500px;
+}
+
+button{
+  width:100%;
+  font-weight:600;
 }
